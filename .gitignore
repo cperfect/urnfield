@@ -32,3 +32,9 @@ vendor/
 code-review-findings_*.md
 
 THOUGHTS.md
+
+# claude
+.claude/
+
+# devcontainer
+.devcontainer/
