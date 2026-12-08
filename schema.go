@@ -101,12 +101,12 @@ type NssElementValidator func(nss []string, delim string) (nssRemainder []string
 // per-element structure is not defined. For single-element pattern matching use
 // RegexNssElementValidatorFunc instead.
 // See https://github.com/gobwas/glob for pattern syntax.
-func GlobNssElementValidatorFunc(glob glob.Glob) NssElementValidator {
+func GlobNssElementValidatorFunc(pattern *glob.Pattern) NssElementValidator {
 	return func(nss []string, delim string) ([]string, *NssSchema, error) {
 		if len(nss) == 0 {
 			return nil, nil, fmt.Errorf("expected element matching glob pattern but got none")
 		}
-		if !glob.Match(strings.Join(nss, delim)) {
+		if !pattern.Match(strings.Join(nss, delim)) {
 			return nil, nil, fmt.Errorf("bad value for element: value %s should match glob pattern", nss)
 		}
 		return []string{}, nil, nil
