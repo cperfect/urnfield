@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.0.1] - 2026-12-08
+### Bug Fixes
+
+- Apply dependabot bumps
+- **schema**: Update GlobNssElementValidatorFunc for github.com/gobwas/glob v1.0.0 API
+### Maintenance
+
+- **deps**: Bump actions/setup-go from 6 to 7 in the all-actions group
+- **deps**: Bump the all-dependencies group across 1 directory with 2 updates
+- **deps**: Bump the all-dependencies group across 1 directory with 2 updates
+- **devcontainer**: Add ssh agent and signing key config for git usage
+- Untrack devcontainer and claude folder
 ## [2.0.0] - 2026-06-27
 ### ⚠ Breaking Changes
 
@@ -14,6 +26,8 @@ All notable changes to this project will be documented in this file.
 
 - Check out spec submodule for conformance vectors
 - Check out spec submodule in prepare-release workflow
+- Require a v2.x.x version in prepare-release
+- Harden prepare-release against version script injection
 ### Documentation
 
 - Document spec-first workflow and conformance suite
@@ -26,6 +40,7 @@ All notable changes to this project will be documented in this file.
 - **deps**: Bump actions/checkout from 6 to 7 in the all-actions group
 - **ai**: Grants Claude Go development task permissions
 - Drop manual CHANGELOG entry
+- **release**: Prepare v2.0.0
 ### Tests
 
 - Add spec conformance runner (red)
